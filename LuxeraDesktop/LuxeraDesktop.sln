@@ -5,7 +5,7 @@ VisualStudioVersion = 17.14.37203.1
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HMSDesktop", "HMSDesktop\HMSDesktop.csproj", "{97021D30-5611-F868-D9B6-B84A07AF9DE4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HMSShared", "..\HMSShared\HMSShared.csproj", "{6AE26B1F-D250-A302-367B-52845BA79B01}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HMSShared", "HMSShared\HMSShared.csproj", "{78DDDCF6-237C-4568-7E17-032894FD7148}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,10 +17,10 @@ Global
 		{97021D30-5611-F868-D9B6-B84A07AF9DE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{97021D30-5611-F868-D9B6-B84A07AF9DE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{97021D30-5611-F868-D9B6-B84A07AF9DE4}.Release|Any CPU.Build.0 = Release|Any CPU
-		{6AE26B1F-D250-A302-367B-52845BA79B01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{6AE26B1F-D250-A302-367B-52845BA79B01}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{6AE26B1F-D250-A302-367B-52845BA79B01}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{6AE26B1F-D250-A302-367B-52845BA79B01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78DDDCF6-237C-4568-7E17-032894FD7148}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78DDDCF6-237C-4568-7E17-032894FD7148}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78DDDCF6-237C-4568-7E17-032894FD7148}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78DDDCF6-237C-4568-7E17-032894FD7148}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

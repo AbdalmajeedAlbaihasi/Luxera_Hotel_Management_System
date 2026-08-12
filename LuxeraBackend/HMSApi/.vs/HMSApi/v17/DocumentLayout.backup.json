@@ -1,0 +1,342 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E79464-C4CB-4F02-9E4F-05C8F1CA8024}|..\\HMSShared\\HMSShared.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxerabackend\\hmsshared\\dtos\\audit\\auditlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\AuditBusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxerabackend\\hmsapi\\controllers\\clientapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|solutionrelative:controllers\\clientapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxerabackend\\hmsapi\\controllers\\nationalitiesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|solutionrelative:controllers\\nationalitiesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxerabackend\\hmsapi\\controllers\\reservationsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|solutionrelative:controllers\\reservationsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxerabackend\\hmsapi\\controllers\\rolesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|solutionrelative:controllers\\rolesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxerabackend\\hmsapi\\controllers\\roomsapicontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|solutionrelative:controllers\\roomsapicontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxerabackend\\hmsapi\\controllers\\roomtypesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27E8F6C8-2188-4E25-A82F-B3CDCCCC12CF}|HMSApi.csproj|solutionrelative:controllers\\roomtypesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\AuditDataAccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsClientBusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsNationalitiesData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsNationalitiesBusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsReservationsData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsReservationsBusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsRolesBusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsRolesData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsRoomsBusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsRoomsData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsRoomTypesBusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsRoomTypesData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuditLogDTO.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSShared\\DTOs\\Audit\\AuditLogDTO.cs",
+              "RelativeDocumentMoniker": "..\\HMSShared\\DTOs\\Audit\\AuditLogDTO.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSShared\\DTOs\\Audit\\AuditLogDTO.cs",
+              "RelativeToolTip": "..\\HMSShared\\DTOs\\Audit\\AuditLogDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T10:12:59.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuditBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\AuditBusiness.cs",
+              "RelativeDocumentMoniker": "..\\..\\HMSBusinessLayer\\AuditBusiness.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\AuditBusiness.cs",
+              "RelativeToolTip": "..\\..\\HMSBusinessLayer\\AuditBusiness.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:39:59.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuditDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\AuditDataAccess.cs",
+              "RelativeDocumentMoniker": "..\\..\\HTMDataAccessLayer\\AuditDataAccess.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\AuditDataAccess.cs",
+              "RelativeToolTip": "..\\..\\HTMDataAccessLayer\\AuditDataAccess.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:39:55.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\ClientAPIController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientAPIController.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\ClientAPIController.cs",
+              "RelativeToolTip": "Controllers\\ClientAPIController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAQwJEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:38:34.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsClientBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsClientBusiness.cs",
+              "RelativeDocumentMoniker": "..\\..\\HMSBusinessLayer\\clsClientBusiness.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsClientBusiness.cs",
+              "RelativeToolTip": "..\\..\\HMSBusinessLayer\\clsClientBusiness.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAQwFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:38:29.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "clsNationalitiesData.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsNationalitiesData.cs",
+              "RelativeDocumentMoniker": "..\\..\\HTMDataAccessLayer\\clsNationalitiesData.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsNationalitiesData.cs",
+              "RelativeToolTip": "..\\..\\HTMDataAccessLayer\\clsNationalitiesData.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAQwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:32:57.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NationalitiesAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\NationalitiesAPIController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NationalitiesAPIController.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\NationalitiesAPIController.cs",
+              "RelativeToolTip": "Controllers\\NationalitiesAPIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:33:08.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "clsNationalitiesBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsNationalitiesBusiness.cs",
+              "RelativeDocumentMoniker": "..\\..\\HMSBusinessLayer\\clsNationalitiesBusiness.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsNationalitiesBusiness.cs",
+              "RelativeToolTip": "..\\..\\HMSBusinessLayer\\clsNationalitiesBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:33:03.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReservationsAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\ReservationsAPIController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReservationsAPIController.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\ReservationsAPIController.cs",
+              "RelativeToolTip": "Controllers\\ReservationsAPIController.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAgwL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:29:07.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "clsReservationsData.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsReservationsData.cs",
+              "RelativeDocumentMoniker": "..\\..\\HTMDataAccessLayer\\clsReservationsData.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsReservationsData.cs",
+              "RelativeToolTip": "..\\..\\HTMDataAccessLayer\\clsReservationsData.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAAQwPAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:28:55.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "clsReservationsBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsReservationsBusiness.cs",
+              "RelativeDocumentMoniker": "..\\..\\HMSBusinessLayer\\clsReservationsBusiness.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsReservationsBusiness.cs",
+              "RelativeToolTip": "..\\..\\HMSBusinessLayer\\clsReservationsBusiness.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAQwN0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:28:40.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RolesAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\RolesAPIController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RolesAPIController.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\RolesAPIController.cs",
+              "RelativeToolTip": "Controllers\\RolesAPIController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAG8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:26:01.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "clsRolesBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsRolesBusiness.cs",
+              "RelativeDocumentMoniker": "..\\..\\HMSBusinessLayer\\clsRolesBusiness.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsRolesBusiness.cs",
+              "RelativeToolTip": "..\\..\\HMSBusinessLayer\\clsRolesBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:25:55.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "clsRolesData.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsRolesData.cs",
+              "RelativeDocumentMoniker": "..\\..\\HTMDataAccessLayer\\clsRolesData.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsRolesData.cs",
+              "RelativeToolTip": "..\\..\\HTMDataAccessLayer\\clsRolesData.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAAAKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:25:51.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoomsAPIController .cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\RoomsAPIController .cs",
+              "RelativeDocumentMoniker": "Controllers\\RoomsAPIController .cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\RoomsAPIController .cs",
+              "RelativeToolTip": "Controllers\\RoomsAPIController .cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAQwKAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:22:37.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "clsRoomsBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsRoomsBusiness.cs",
+              "RelativeDocumentMoniker": "..\\..\\HMSBusinessLayer\\clsRoomsBusiness.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsRoomsBusiness.cs",
+              "RelativeToolTip": "..\\..\\HMSBusinessLayer\\clsRoomsBusiness.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:22:30.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "clsRoomsData.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsRoomsData.cs",
+              "RelativeDocumentMoniker": "..\\..\\HTMDataAccessLayer\\clsRoomsData.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsRoomsData.cs",
+              "RelativeToolTip": "..\\..\\HTMDataAccessLayer\\clsRoomsData.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAqwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:22:21.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoomTypesAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\RoomTypesAPIController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RoomTypesAPIController.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraBackend\\HMSApi\\Controllers\\RoomTypesAPIController.cs",
+              "RelativeToolTip": "Controllers\\RoomTypesAPIController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:16:00.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "clsRoomTypesBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsRoomTypesBusiness.cs",
+              "RelativeDocumentMoniker": "..\\..\\HMSBusinessLayer\\clsRoomTypesBusiness.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HMSBusinessLayer\\clsRoomTypesBusiness.cs",
+              "RelativeToolTip": "..\\..\\HMSBusinessLayer\\clsRoomTypesBusiness.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:15:52.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "clsRoomTypesData.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsRoomTypesData.cs",
+              "RelativeDocumentMoniker": "..\\..\\HTMDataAccessLayer\\clsRoomTypesData.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\HTMDataAccessLayer\\clsRoomTypesData.cs",
+              "RelativeToolTip": "..\\..\\HTMDataAccessLayer\\clsRoomTypesData.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAAAKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:15:42.582Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

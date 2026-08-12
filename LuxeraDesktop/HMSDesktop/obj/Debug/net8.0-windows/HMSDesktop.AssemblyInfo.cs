@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HMSDesktop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5dba24e3bbc55768f29c1fc750dd3d7041e0ba8d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e2b2df747b8b68f6d6aaeebadba41eb9f40806af")]
 [assembly: System.Reflection.AssemblyProductAttribute("HMSDesktop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HMSDesktop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

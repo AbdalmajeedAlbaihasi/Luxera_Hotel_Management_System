@@ -1,0 +1,108 @@
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.deps.json
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfo.cs
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\refint\HMSDataAccessLayer.dll
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\Abdalmajeed\Desktop\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\ref\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.deps.json
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfo.cs
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\refint\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\الفلاشه\ملفات سطح المكتب\مشروع التخرج\HTMDataAccessLayer\obj\Debug\net8.0\ref\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.deps.json
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfo.cs
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\obj\Debug\net8.0\refint\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\HTMDataAccessLayer\obj\Debug\net8.0\ref\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.deps.json
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfo.cs
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\obj\Debug\net8.0\refint\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\المشروع كامل هنا\HTMDataAccessLayer\obj\Debug\net8.0\ref\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.deps.json
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfo.cs
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\obj\Debug\net8.0\refint\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\مشاريع البرمجه\Otel Yönetim Sistemi\Full_Project\HTMDataAccessLayer\obj\Debug\net8.0\ref\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.deps.json
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfo.cs
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.sourcelink.json
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\refint\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\ref\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataA.BBEED192.Up2Date
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSShared.dll
+C:\Users\2tita\Desktop\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSShared.pdb
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.deps.json
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSShared.dll
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\bin\Debug\net8.0\HMSShared.pdb
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfo.cs
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.sourcelink.json
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataA.BBEED192.Up2Date
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\refint\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\HTMDataAccessLayer\obj\Debug\net8.0\ref\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.deps.json
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\bin\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\bin\Debug\net8.0\HMSShared.dll
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\bin\Debug\net8.0\HMSShared.pdb
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.AssemblyInfo.cs
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.sourcelink.json
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataA.BBEED192.Up2Date
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\refint\HMSDataAccessLayer.dll
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\HMSDataAccessLayer.pdb
+C:\Users\2tita\Desktop\My_Projects\Luxera_Hotel_Management_System\Luxera_Hotel_Management_System\LuxeraBackend\HTMDataAccessLayer\obj\Debug\net8.0\ref\HMSDataAccessLayer.dll

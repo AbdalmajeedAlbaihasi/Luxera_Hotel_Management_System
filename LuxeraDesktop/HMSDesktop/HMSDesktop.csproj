@@ -20,7 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\HMSShared\HMSShared.csproj" />
+    <ProjectReference Include="..\HMSShared\HMSShared.csproj" />
   </ItemGroup>
 
   <ItemGroup>

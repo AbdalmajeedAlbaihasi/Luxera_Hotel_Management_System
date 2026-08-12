@@ -1,7 +1,23 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\2tita\\Desktop\\\u0645\u0634\u0627\u0631\u064A\u0639 \u0627\u0644\u0628\u0631\u0645\u062C\u0647\\Luxera_Hotel_Management_System_v2\\LuxeraDesktop\\",
+  "WorkspaceRootPath": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraDesktop\\",
   "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97021D30-5611-F868-D9B6-B84A07AF9DE4}|HMSDesktop\\HMSDesktop.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxeradesktop\\hmsdesktop\\user control\\ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97021D30-5611-F868-D9B6-B84A07AF9DE4}|HMSDesktop\\HMSDesktop.csproj|solutionrelative:hmsdesktop\\user control\\ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97021D30-5611-F868-D9B6-B84A07AF9DE4}|HMSDesktop\\HMSDesktop.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxeradesktop\\hmsdesktop\\user control\\ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97021D30-5611-F868-D9B6-B84A07AF9DE4}|HMSDesktop\\HMSDesktop.csproj|solutionrelative:hmsdesktop\\user control\\ucuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97021D30-5611-F868-D9B6-B84A07AF9DE4}|HMSDesktop\\HMSDesktop.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxeradesktop\\hmsdesktop\\fmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97021D30-5611-F868-D9B6-B84A07AF9DE4}|HMSDesktop\\HMSDesktop.csproj|solutionrelative:hmsdesktop\\fmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97021D30-5611-F868-D9B6-B84A07AF9DE4}|HMSDesktop\\HMSDesktop.csproj|c:\\users\\2tita\\desktop\\my_projects\\luxera_hotel_management_system\\luxera_hotel_management_system\\luxeradesktop\\hmsdesktop\\fmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{97021D30-5611-F868-D9B6-B84A07AF9DE4}|HMSDesktop\\HMSDesktop.csproj|solutionrelative:hmsdesktop\\fmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -25,7 +41,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -45,58 +61,108 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ucUser.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraDesktop\\HMSDesktop\\User Control\\ucUser.cs",
+              "RelativeDocumentMoniker": "HMSDesktop\\User Control\\ucUser.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraDesktop\\HMSDesktop\\User Control\\ucUser.cs",
+              "RelativeToolTip": "HMSDesktop\\User Control\\ucUser.cs",
+              "ViewState": "AgIAACcBAAAAAAAAAADwv6sAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T10:24:17.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fmMain.cs",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraDesktop\\HMSDesktop\\fmMain.cs",
+              "RelativeDocumentMoniker": "HMSDesktop\\fmMain.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraDesktop\\HMSDesktop\\fmMain.cs",
+              "RelativeToolTip": "HMSDesktop\\fmMain.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAvwE0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T10:21:25.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "fmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraDesktop\\HMSDesktop\\fmMain.cs",
+              "RelativeDocumentMoniker": "HMSDesktop\\fmMain.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraDesktop\\HMSDesktop\\fmMain.cs [Design]",
+              "RelativeToolTip": "HMSDesktop\\fmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T10:21:20.143Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "ucUser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraDesktop\\HMSDesktop\\User Control\\ucUser.cs",
+              "RelativeDocumentMoniker": "HMSDesktop\\User Control\\ucUser.cs",
+              "ToolTip": "C:\\Users\\2tita\\Desktop\\My_Projects\\Luxera_Hotel_Management_System\\Luxera_Hotel_Management_System\\LuxeraDesktop\\HMSDesktop\\User Control\\ucUser.cs [Design]",
+              "RelativeToolTip": "HMSDesktop\\User Control\\ucUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T10:20:24.308Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "NationalitiesApiService.cs",
               "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSDes\\Services\\NationalitiesApiService.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\Services\\NationalitiesApiService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\Services\\NationalitiesApiService.cs",
               "ToolTip": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSDes\\Services\\NationalitiesApiService.cs",
-              "RelativeToolTip": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\Services\\NationalitiesApiService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\Services\\NationalitiesApiService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-03T09:49:51Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "ucUser.cs",
               "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs",
               "ToolTip": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs",
-              "RelativeToolTip": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-03T09:46:48.946Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "NationalityListDTO.cs",
               "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSShared\\DTOs\\Nationalities\\NationalityListDTO.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSShared\\DTOs\\Nationalities\\NationalityListDTO.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSShared\\DTOs\\Nationalities\\NationalityListDTO.cs",
               "ToolTip": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSShared\\DTOs\\Nationalities\\NationalityListDTO.cs",
-              "RelativeToolTip": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSShared\\DTOs\\Nationalities\\NationalityListDTO.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSShared\\DTOs\\Nationalities\\NationalityListDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-03T09:49:31.09Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "ucUser.cs [Design]",
               "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs",
               "ToolTip": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs [Design]",
-              "RelativeToolTip": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\User Control\\ucUser.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-03T09:46:29.97Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSDes\\Program.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\Program.cs",
               "ToolTip": "C:\\Users\\2tita\\Desktop\\Luxera_Hotel_Management_System\\HMSDes\\Program.cs",
-              "RelativeToolTip": "..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Luxera_Hotel_Management_System\\HMSDes\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-03T09:37:11.027Z"
