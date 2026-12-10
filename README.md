@@ -37,3 +37,8 @@ The core design centers around modern database management principles and strateg
 ### Prerequisites
 * .NET SDK (compatible with Visual Studio 2022)
 * SQL Server Management Studio (SSMS)
+
+Project Demo
+Watch the full 5-minute and 55-second demonstration of the DVLD system.
+
+[Watch Project Demo on YouTube](https://youtu.be/V0pHD2JvmH0?si=ROHdiY0NVjoo9_Tq)
